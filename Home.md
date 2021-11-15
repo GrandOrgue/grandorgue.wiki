@@ -32,6 +32,6 @@ Support:
 
 [GrandOrgue Installations](GrandOrgue-Installations)
 
-[[project_screenshots]]
+[Screenshots of a few different samplesets in GrandOrgue](Screenshots)
 
 [People involved in the GrandOrgue project](https://github.com/orgs/GrandOrgue/people)
