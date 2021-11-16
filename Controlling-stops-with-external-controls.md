@@ -4,29 +4,29 @@ The screen-shots involve a little cheating as my testing hardware stops are actu
 
 In the Audio/Midi menu choos Midi & Audio Settings and the MIDI Devices tab
 
-[[img src=MIDIPorts.png]]
+![MIDIPorts.png](https://sourceforge.net/p/ourorgan/wiki/Controlling%20stops%20with%20external%20controls/attachment/MIDIPorts.png)
 
 Click the* MIDI-Output-Device...*  button. This dialog will appear
 
-[[img src=OutputDevImage.png]]
+![OutputDevImage.png](https://sourceforge.net/p/ourorgan/wiki/Controlling%20stops%20with%20external%20controls/attachment/OutputDevImage.png)
 
 Select the MIDI device which relates to your physical stops and click OK. Click OK to close the Midi & Audio Settings dialog.
 
 Next, one by one, you configure your stops associating a virtual stop with MIDI messages to and from the real one. Right click a virtual stop. The following dialog will appear with the *Receive* tab selected
 
-[[img src=RightClickedStopBlnk.png]]
+![RightClickedStopBlnk.png](https://sourceforge.net/p/ourorgan/wiki/Controlling%20stops%20with%20external%20controls/attachment/RightClickedStopBlnk.png)
 
 Click *Listen for Event* and operate the physical stop. The fields of the dialog will be filled in corresponding to the channel/note etc. used by the hardware so you will get something like
 
-[[img src=RightClickedStop.png]]
+![RightClickedStop.png](https://sourceforge.net/p/ourorgan/wiki/Controlling%20stops%20with%20external%20controls/attachment/RightClickedStop.png)
 
 Now move to the *Send* tab. This will initially be blank or greyed out (or perhaps have an old configuration!)
 
-[[img src=RightClickedSendBlnk.png]]
+![RightClickedSendBlnk.png](https://sourceforge.net/p/ourorgan/wiki/Controlling%20stops%20with%20external%20controls/attachment/RightClickedSendBlnk.png)
 
 Click the *Copy current receive event* button. The dialog will populate with numbers that are the same as the automatic detection put into the Receive tab.
 
-[[img src=RightClickedSendSet.png]]
+![RightClickedSendSet.png](https://sourceforge.net/p/ourorgan/wiki/Controlling%20stops%20with%20external%20controls/attachment/RightClickedSendSet.png)
 
 Click OK. Now test that clicking the virtual stop changes the real one and using the real one changes the virtual stop.
 
