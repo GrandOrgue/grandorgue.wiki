@@ -1,3 +1,5 @@
+**Note:** More up-to-date information can be found in [BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md)
+
 To rebuild a deb package (Debian/Ubuntu), download the source package (3 files) of the best matching distribution version and run (as normal user):
 ~~~
 sudo apt-get install build-essential fakeroot
