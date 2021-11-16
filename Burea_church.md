@@ -67,7 +67,7 @@ With the GUI console addon:
 
 It also includes several extended versions:
 
-![Burea_church_4x3](https://sourceforge.net/p/ourorgan/samplesets/Burea_church/attachment/Burea_church_4x3.png)
+![Burea_church_4x3](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Burea_church_4x3.png)
 
 ![Burea_church_extended](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Burea_church_extended.png)
 
