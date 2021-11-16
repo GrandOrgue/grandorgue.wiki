@@ -59,19 +59,19 @@ This organ (33/III/P) was built in 1967 by Hammarbergs Orgelbyggeri AB for the c
 Screenshots
 ==========
 
-[[img src=Burea_church.png width=100%]]
+![Burea_church](https://sourceforge.net/p/ourorgan/samplesets/Burea_church/attachment/Burea_church.png)
 
 With the GUI console addon:
 
-[[img src=Burea_chuch_gui.png width=100%]]
+![Burea_chuch_gui](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Burea_chuch_gui.png)
 
 It also includes several extended versions:
 
-[[img src="Burea_church_4x3.png"  width=100%]]
+![Burea_church_4x3](https://sourceforge.net/p/ourorgan/samplesets/Burea_church/attachment/Burea_church_4x3.png)
 
-[[img src=Burea_church_extended.png  width=100%]]
+![Burea_church_extended](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Burea_church_extended.png)
 
 This page includes material published by Lars Palo under the CC BY-SA license.
 
-[Sample Sets]
-[Free Sample Sets]
+[Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Sample-Sets)
+[Free Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Free-Sample-Sets)
