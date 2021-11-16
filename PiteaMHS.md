@@ -3,7 +3,7 @@ Pitea MHS
 
 This organ has been published by Lars Palo under CC Attribution-ShareAlike 2.5 license.
 
-* Sample format: 44.1 kHz, 16 bit stero
+* Sample format: 44.1 kHz, 16 bit stereo
 * Single loop, single release
 * GUI console
 * Temperaments fully supported
@@ -13,69 +13,68 @@ Organ information
 
 This organ (III/P/35) was built in 1989 by Grönlunds Orgelbyggeri AB for Piteå School of Music, Sweden.
 
-* Positiv (I. Positiv, 61 notes, C-c4)
-* Bourdon 8'
-* Flute 4'
-* Nasat 2 3/3'
-* Spitzflute 2'
-* Terz 1 3/5'
-* Mixtur (III)
-* Vox Humana 8'
-* (Tremulant)
-* Öververk (II. Hauphtwerk, 61 notes, C-c4)
-    * Bordon 16'
-    * Prinipal 8'
-    * Hohlflute 8'
-    * Octav 4'
-    * Offenflute 4'
-    * Quinte 2 2/3'
-    * Octav 2'
-    * Korneti (IV)
-    * Mixtur (V)
-    * Trumpet 16'
-    * Trumpet 8'
-    * (Tremulant)
-* Svällverk (III. Swell, 61 notes, C-c4)
-    * Principal 8'
-    * Rohrflute 8 '
-    * Viola di Gamba 8'
-    * Vox celeste 8'
-    * Octav 4'
-    * Koppelflute 4'
-    * Quinteflute 2 2/3'
-    * Waldflute 2'
-    * Nasat 1 1/3'
-    * Scharf (III)'
-    * Dulizan 8
-    * Oboe 8'
-    * Tremulant
+* Huvudverk (Manual I, 61 notes, C-c4)
+  * Gedacktpommer 16'
+  * Principal 8'
+  * Dubbelflöjt 8'
+  * Oktava 4'
+  * Oktava 2'
+  * Cornet V
+  * Mixtur IV
+  * Trumpet 8'
+* Öververk (Manual II, 61 notes, C-c4)
+  * Gedackt 8'
+  * Fleut d'amour 8'
+  * Princiapal 4'
+  * Koppelflöjt 4'
+  * Kvinta 2 2/3'
+  * Waldflöjt 2'
+  * Ters 1 3/5'
+  * Scharf III
+  * Cromorne 8'
+  * Tremulant
+* Svällverk (Manual III, 61 notes, C-c4)
+  * Borduna 16'
+  * Borduna 8'
+  * Flute Harmonique 8'
+  * Gamba 8'
+  * Voix celeste 8'
+  * Flute octaviant 4'
+  * Piccolo 2'
+  * Mixtur V
+  * Oboe 8'
+  * Trompette Harmonique 8'
+  * Clairon 4'
+  * Tremulant
 * Pedal (32 notes, C-g1)
-    * Principal 16'
-    * Subbas 16'
-    * Octavbass 8'
-    * Gedackt 8'
-    * Rauschpfeife (III)
-    * Choralbass 8'
-    * 'Trumpet 8'
-    * Posaune 16'
+  * Subbas 16'
+  * Oktava 8'
+  * Gedackt 8'
+  * Oktava 4'
+  * Basun 16'
+  * Trumpet 8' (III)
+  * Clarion 4' (III)
     
   
 
 
 Screenshots
 ==========
-[[img src=PiteaMHS_main.png width=100%]]
+![PiteaMHS_main.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/PiteaMHS_main.png)
 
 It includes an extra left and right stop panel:
-[[img src=PiteaMHS_Left.png width=40%]] [[img src=PiteaMHS_Right.png width=40%]]
+
+![PiteaMHS_Left.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/PiteaMHS_Left.png) ![PiteaMHS_Right.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/PiteaMHS_Right.png)
 
 It includes an additional stop panel:
-[[img src=PiteaMHS_LargeText.png width=100%]]
 
-It also includes a small positv:
-[[img src=Pitea_positv.png width=100%]]
+![PiteaMHS_LargeText.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/PiteaMHS_LargeText.png)
+
+It also includes a small positve organ:
+
+![Pitea_positv.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Pitea_positv.png)
 
 This page includes material published by Lars Palo under the CC BY-SA license.
 
-[Sample Sets]
-[Free Sample Sets]
+[Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Sample-Sets)
+[Free Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Free-Sample-Sets)
