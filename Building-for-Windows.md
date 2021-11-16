@@ -1,7 +1,9 @@
-Windows version are automatically build. You can see the update to date process including logs at:
+Windows binary files are automatically built here on GitHub. You can find releases as well as intermediate builds on:
 
-* https://build.opensuse.org/package/show/home:e9925248:mingw/mingw32-grandorgue
-* https://build.opensuse.org/package/show/home:e9925248:mingw/mingw64-grandorgue
+* https://github.com/GrandOrgue/grandorgue/releases
+* https://github.com/GrandOrgue/grandorgue/actions
+
+Note: More up-to-date information on building for windows can be found in [BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md)
 
 ----
 
@@ -61,4 +63,4 @@ Then rerun rpmbuild.
 -----
 
 
- [Footnotes - building for Windows]
+[Footnotes - building for Windows](https://github.com/GrandOrgue/grandorgue/wiki/Footnotes---building-for-Windows)
