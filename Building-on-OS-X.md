@@ -1,3 +1,5 @@
+**Note:** More up-to-date information can be found in [BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md), the information below should be considered obsolete.
+
 The GO sources contain a file named .travis.yml. It contains all currently necessary steps for building a GO binary. See https://travis-ci.org/e9925248/grandorgue/ for the results/logs.
 
 -----
