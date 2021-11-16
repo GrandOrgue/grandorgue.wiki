@@ -28,13 +28,13 @@ This organ (6/I/P) was built in 1990 by Johannes Menzel Orgelbyggeri AB for the 
 Screenshots
 =======
 
-[[img src=Burea_funeral_main.png width=100%]]
+![Burea_funeral_main.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Burea_funeral_main.png)
 
 It also includes an extended version:
 
-[[img src=Burea_funeral_extend_main.png width=100%]]
+![Burea_funeral_extend_main.png](http://www.familjenpalo.se/sites/default/files/bilder/screenshots/Burea_funeral_extend_main.png)
 
 This page includes material published by Lars Palo under the CC BY-SA license.
 
-[Sample Sets]
-[Free Sample Sets]
+[Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Sample-Sets)
+[Free Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Free-Sample-Sets)
