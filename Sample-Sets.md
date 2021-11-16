@@ -12,7 +12,6 @@ Please read the individual license agrements for details.
     * Kalvträsk Church: 24 bit, 48kHz, 1 manual, pedal 7 stops - extended version 2 manual, pedal, 33 stops included
     * [Piteå School of Music](PiteaMHS): 16 bit, 44.1kHz, 3 manuals, pedal, 35 stops
     * Bureå Church choir organ: 24 bit, 48kHz, 1 manual, pedal, 7 stops
-    * Multi-Release Demo - 1 stop of Norrfärden, mean tone [download link fails] 
     * Coupler demo - http://www.familjenpalo.se/sites/default/files/sampleset/demo-16-4.7z
     * GrandOrgue ODFs for samplesets by others - http://www.familjenpalo.se/vpo/others
 
@@ -79,8 +78,8 @@ https://plus.google.com/103958129553708971826
     * Naxxar organ (http://maltesepipeorgans3.webs.com)
 
       (Kindly note that these websites will no longer be accessible after 31 March 2021 and attempts are being made to migrate to another web hosting service. In case of difficulty or delay in publishing the new url, kindly contact Mark Bugeja on marcusfb(at)gmail(dot)com)
-                                                                                                                                                                                                                                           .
-* Piotr Grabowski http://www.piotrgrabowski.pl/
+                                                                            
+* Piotr Grabowski https://piotrgrabowski.pl/
     * Skrzatusz - 18 stops, 2 manual + pedal
     * Melcer Chamber Music Hall - 15 stops, 2 manual + pedal
     * Długa Kościelna - 22 stops, 2 manual + pedal
@@ -91,6 +90,7 @@ https://plus.google.com/103958129553708971826
     * Green Positiv - 3 stops, 1 manual
 
 * Panos Virtual Organs (site owner died)
+
 * BONZI ANDREA ANGELO (broken)
     * QT8 http://www.organitaliani.andreabonzi.it/
 
@@ -119,4 +119,4 @@ Please read the individual license agrements for details.
 
 
 Sub-Categories:
-[Free Sample Sets]
+[Free Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Free-Sample-Sets)
