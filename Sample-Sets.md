@@ -7,10 +7,10 @@ These sample sets are supported by GrandOrgue under different license agreements
 Please read the individual license agrements for details.
 
 * Sample sets from Lars Palo http://www.familjenpalo.se/vpo/download
-    * [Bureå Funeral Chapel](Burea_funeral): 16 bit, 44.1kHz, 1 manual, 6 stops - extended version included
-    * [Bureå Church](Burea_church): 16 bit, 44.1kHz, 3 manuals, pedal, 33 stops - extended version included
-    * Kalvträsk Church: 24 bit, 48kHz, 1 manual, pedal 7 stops - extended version 2 manual, pedal, 33 stops included
-    * [Piteå School of Music](PiteaMHS): 16 bit, 44.1kHz, 3 manuals, pedal, 35 stops
+    * [Bureå Funeral Chapel](http://familjenpalo.se/vpo/burea-funeral-chapel/): 16 bit, 44.1kHz, 1 manual, 6 stops - extended version included
+    * [Bureå Church](http://familjenpalo.se/vpo/about-burea-church/): 16 bit, 44.1kHz, 3 manuals, pedal, 33 stops - extended version included
+    * [Kalvträsk Church](http://familjenpalo.se/vpo/kalvtrask/): 24 bit, 48kHz, 1 manual, pedal 7 stops - extended version 2 manual, pedal, 33 stops included
+    * [Piteå School of Music](http://familjenpalo.se/vpo/pitea-mhs/): 16 bit, 44.1kHz, 3 manuals, pedal, 35 stops
     * Bureå Church choir organ: 24 bit, 48kHz, 1 manual, pedal, 7 stops
     * Coupler demo - http://www.familjenpalo.se/sites/default/files/sampleset/demo-16-4.7z
     * GrandOrgue ODFs for samplesets by others - http://www.familjenpalo.se/vpo/others
@@ -116,7 +116,3 @@ Please read the individual license agrements for details.
     * Silbermann Zöblitz
     * Magnuskerk Anloo
     * Billerbeck Surround
-
-
-Sub-Categories:
-[Free Sample Sets](https://github.com/GrandOrgue/grandorgue/wiki/Free-Sample-Sets)
