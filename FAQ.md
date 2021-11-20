@@ -1,5 +1,17 @@
 A Note: It is usually better to ask question via the [public forum](https://github.com/GrandOrgue/grandorgue/discussions) than to mail GO developers directly. For common problems, you will likely get faster anwsers, because other GO users also can help. Additionally, the discussion is preserved for the public - so if somebody comes up with the same question, the previous answers are available.
 
+* Where can I download GrandOrgue?
+
+Pre-built packages of binaries are provided here on GitHub for Linux, Windows and OS X.
+
+Official builds of releases https://github.com/GrandOrgue/grandorgue/releases
+
+Intermediate builds for testing https://github.com/GrandOrgue/grandorgue/actions
+
+* How do I install/upgrade GrandOrgue?
+
+See https://github.com/GrandOrgue/grandorgue/blob/master/INSTALL.md for information on installing/upgrading GrandOrgue.
+
 * What about latency?
 
 GO ships with safe (=bigger) latency settings. Lower samples per buffers decrease latency but also limit polyphony.  Each sound card entry in GO has a "desired latency" setting (default: 50 ms).
@@ -8,23 +20,11 @@ GO ships with safe (=bigger) latency settings. Lower samples per buffers decreas
 
 The Windows builds on GitHub include support for ASIO. GO also directly supports WDK/KS, which is wrapped by ASIO4ALL. A previous recommendation was to use WDM/KS and WASAPI in preference over ASIO. If WASAPI does not work, try a different samplerate in GrandOrgue.
 
-*  Where can I download GrandOrgue for Linux?
-
-Linux binaries are provided via the [official releases page](https://github.com/GrandOrgue/grandorgue/releases). Also see https://github.com/GrandOrgue/grandorgue/blob/master/INSTALL.md for further information.
-
-* Where can I download GrandOrgue for Windows and OS X?
-
-Official builds of releases https://github.com/GrandOrgue/grandorgue/releases
-
-Intermediate builds for testing https://github.com/GrandOrgue/grandorgue/actions
-
 * How is GrandOrgue developed?
 
-We determine the GrandOrgue version number based on the type of changes done to the source code in our repository. The first number indicate `major version`, the second number `minor version`, the third number `build version` and the last part after the dash is package information number where a -1 indicates a release and a -0.Number indicate an intermediate testing build. So a higher number means a more recent GrandOrgue.
+GrandOrgue uses an agile development model. We determine the GrandOrgue version number based on the type of changes done to the source code in our repository. The first number indicate `major version`, the second number `minor version`, the third number `build version` and the last part after the dash is package information number where a -1 indicates a release and a -0.Number indicate an intermediate testing build. So a higher number means a more recent GrandOrgue.
 
 Our [CHANGELOG.md](https://github.com/GrandOrgue/grandorgue/blob/master/CHANGELOG.md) contain the changelog.
-
-GrandOrgue uses a agile development model.
 
 * A bug has been fixed in GO ''1234''. Where can I download it?
 
