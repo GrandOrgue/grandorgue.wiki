@@ -1,15 +1,10 @@
 GrandOrgue is a sample based pipe organ simulator. When connected to MIDI keyboards and an audio system, it can accurately simulate the sound of a real pipe organ. This application has builds for Linux, Windows and OS X.
 
+Download GrandOrgue: [![Release](https://img.shields.io/github/v/release/GrandOrgue/grandorgue)](https://github.com/GrandOrgue/grandorgue/releases)
+
+Samplesets: [The Sample Sets wiki page](Sample-Sets)
+
 Tutorials: https://www.youtube.com/playlist?list=PLNz9AJhjubTdoQoBf6TGADcTSOEyk0X5I
-
-Samplesets:  [The Sample Sets wiki page](Sample-Sets)
-
-Build instructions for Windows, Linux and MacOS (OSX): [Instructions are available in BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md)
-
-Impulse Responses: [The Impulse Responses wiki page](Impulse-Responses)
-
-[![Release](https://img.shields.io/github/v/release/GrandOrgue/grandorgue)](https://github.com/GrandOrgue/grandorgue/releases)
-
 
 
 Quickstart-Guide:
@@ -30,7 +25,7 @@ Support:
 * An old forum can be found at http://www.magle.dk/music-forums/electronic-digital-organs/ (_for reading legacy information mostly_)
 * German support forum https://mps-orgelseite.de/home/forum/index.php?board/30-grandorgue/
 
-[GrandOrgue Installations](GrandOrgue-Installations)
+[GrandOrgue Console Projects](https://github.com/GrandOrgue/grandorgue/wiki/GrandOrgue-Console-Projects)
 
 [Screenshots of a few different samplesets in GrandOrgue](Screenshots)
 
