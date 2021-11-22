@@ -39,14 +39,3 @@ See [BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md) in
 GO includes a "telegram style" ODF and organ package reference in its help (Anybody is welcome to submit improvements for our help). You should also enable "strict ODF mode" in the GO settings, as this will report various potential problems. In regards to temperament handling, it will only report larger, probably incorrect retunings - each pipe of each stop still needs to be checked manually in equal temperament for smaller errors.
 
 * [Broken MIDI Adapters](https://github.com/GrandOrgue/grandorgue/wiki/Broken-MIDI-Adapters)
-
-* There are no GO Packages for my Ubuntu/Debian derived distribution XXXX
-
-We can't provide binaries for all distributions. If you are missing binaries, grab the source package for the closest matching distribution https://github.com/GrandOrgue/grandorgue/releases [a .dsc file, a diff.gz file and a tar.gz file] and run in a terminal:
-~~~
-sudo apt-get install build-essential fakeroot
-dpkg-source -x grandorgue*.dsc
-cd grandorgue-0.3.*
-dpkg-buildpackage -rfakeroot
-~~~
-Then install the resulting .deb packages.
