@@ -38,6 +38,6 @@ See [BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md) in
 
 GO includes a "telegram style" ODF and organ package reference in its help (Anybody is welcome to submit improvements for our help). You should also enable "strict ODF mode" in the GO settings, as this will report various potential problems. In regards to temperament handling, it will only report larger, probably incorrect retunings - each pipe of each stop still needs to be checked manually in equal temperament for smaller errors.
 
-There is [OdfEdit](https://github.com/eturpault/OdfEdit) - a python3-based GUI tool for editing ODFs.
+There is [OdfEdit](https://github.com/GrandOrgue/ODFEdit) - a python3-based GUI tool for editing ODFs.
 
 * [Broken MIDI Adapters](https://github.com/GrandOrgue/grandorgue/wiki/Broken-MIDI-Adapters)
