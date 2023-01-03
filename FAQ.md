@@ -22,7 +22,7 @@ The Windows builds on GitHub include support for ASIO. GO also directly supports
 
 * What linux desktop environments is GrandOrgue compatible with?
 
-Grandorgue works on linux with any popular desktop environments, including Gnome, KDE, LXDE, Cinnamon. They may run on top of an x11 or a wayland window system. But restoring GrandOrgue panels size and positions works fine only on xorg, and it may have some issues on wayland [See more here](https://github.com/GrandOrgue/grandorgue/issues/1271), so x11 is preferable for GrandOrgue. You can obtain your current window system with the command ``echo $XDG_SESSION_TYPE`` in the terminal window. Ususlly you can select the window system when you log on to linux.
+Grandorgue works on linux with any popular desktop environments, including Gnome, KDE, LXDE, Cinnamon. They may run on top of an x11 or a wayland window system. But restoring GrandOrgue panels size and positions works fine only on xorg, and it may have some issues on wayland, so x11 is preferable for GrandOrgue. [See more here](https://github.com/GrandOrgue/grandorgue/issues/1271). You can obtain your current window system with the command ``echo $XDG_SESSION_TYPE`` in the terminal window. Ususlly you can select the window system when you log on to linux.
 
 * How is GrandOrgue developed?
 
