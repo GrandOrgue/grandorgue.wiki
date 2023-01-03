@@ -44,4 +44,11 @@ GO includes a "telegram style" ODF and organ package reference in its help (Anyb
 
 There is [OdfEdit](https://github.com/GrandOrgue/ODFEdit) - a python3-based GUI tool for editing ODFs.
 
+* There are lots of awesome sample sets for Haupwerk. Can I use them with GrandOrgue?
+
+GrandOrgue can not load a Hauptwerk sample set directly, but if the samples are not encrypted, you can add a GrandOrgue-style ODF for the set and then you can open it with GrandOrgue. There are two options of getting ODF for hauptwerk-style sample sets:
+
+    - Searching it in internet. There are some links here: https://github.com/GrandOrgue/grandorgue/wiki/Sample-Sets
+    - Converting the Hauptwerk-style definition file to the Grandorgue format with [OdfEdit 2.0](https://github.com/GrandOrgue/ODFEdit)
+
 * [Broken MIDI Adapters](https://github.com/GrandOrgue/grandorgue/wiki/Broken-MIDI-Adapters)
