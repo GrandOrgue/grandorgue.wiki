@@ -63,6 +63,12 @@ https://plus.google.com/103958129553708971826
     * Chat, forum, ...
     * Also offers ODFs for full-version commercial sets (see list below)
 
+* Sonus Paradisi
+    * lots of ODFs can be found at [MPS Orgelseite](https://grandorgue.de)
+    * Buckeburg, Janke Organ, Surround Demo: 24 bit, 48kHz, 4 channels (some ranks in 6 channels), 3 manual, pedal, 47 stops. 32GB RAM is minimum (for load stereo-only), 64 GB RAM is recommended
+        * The information and the download link: https://www.sonusparadisi.cz/en/blog/buckeburg-vol-1-complete-virtual-organ-47-stops-for-free/
+        * The ODF: https://github.com/GrandOrgue/ODFEdit/files/10327125/Buckeburg.Janke.Organ.Surround.Demo.zip
+
 * Pere Casulleras: http://samplesets.casacota.net
     * Gerhard Grenzing organ, Barcelona 2002 - http://www.casacota.net/perl?num=1404987288
     * Claviorganum Lorenz Hauslaib, Nürnberg 1590 - http://www.casacota.net/perl?num=1404987463
