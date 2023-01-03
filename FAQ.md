@@ -20,6 +20,10 @@ GO ships with safe (=bigger) latency settings. Lower samples per buffers decreas
 
 The Windows builds on GitHub include support for ASIO. GO also directly supports WDK/KS, which is wrapped by ASIO4ALL. A previous recommendation was to use WDM/KS and WASAPI in preference over ASIO. If WASAPI does not work, try a different samplerate in GrandOrgue.
 
+* What linux desktop environments is GrandOrgue compatible with?
+
+Grandorgue works on linux with any popular desktop environments, including Gnome, KDE, LXDE, Cinnamon. They may run on top of an x11 or a wayland window system. But restoring GrandOrgue panels size and positions works fine only on xorg, and it may have some issues on wayland [See more here](https://github.com/GrandOrgue/grandorgue/issues/1271), so x11 is preferable for GrandOrgue. You can obtain your current window system with the command ``echo $XDG_SESSION_TYPE`` in the terminal window. Ususlly you can select the window system when you log on to linux.
+
 * How is GrandOrgue developed?
 
 GrandOrgue uses an agile development model. We determine the GrandOrgue version number based on the type of changes done to the source code in our repository. The first number indicate `major version`, the second number `minor version`, the third number `build version` and the last part after the dash is package information number where a -1 indicates a release and a -0.Number indicate an intermediate testing build. So a higher number means a more recent GrandOrgue.
