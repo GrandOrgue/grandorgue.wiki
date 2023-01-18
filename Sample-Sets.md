@@ -12,6 +12,7 @@ Please read the individual license agrements for details.
     * [Kalvträsk Church](http://familjenpalo.se/vpo/kalvtrask/): 24 bit, 48kHz, 1 manual, pedal 7 stops - extended version 2 manual, pedal, 33 stops included
     * [Piteå School of Music](http://familjenpalo.se/vpo/pitea-mhs/): 16 bit, 44.1kHz, 3 manuals, pedal, 35 stops
     * Bureå Church choir organ: 24 bit, 48kHz, 1 manual, pedal, 7 stops
+    * [Norrfjärden Church baroque replica organ](http://familjenpalo.se/vpo/about-my-samplesets/norrfjarden-church): 24 bit, 44.1kHz, 3 manuals, pedal, 36 stops + tremulants, couplers and effects
     * Coupler demo - http://www.familjenpalo.se/sites/default/files/sampleset/demo-16-4.7z
     * GrandOrgue ODFs for samplesets by others - http://www.familjenpalo.se/vpo/others
 
