@@ -101,6 +101,13 @@ https://plus.google.com/103958129553708971826
 * BONZI ANDREA ANGELO (broken)
     * QT8 http://www.organitaliani.andreabonzi.it/
 
+* Binauralpipes: http://binauralpipes.com/instrumente
+    * [Niederzwehren](http://binauralpipes.com/niederzwehren) - Noeske (1987) - 24 III/P
+    * [Obersuhl](http://binauralpipes.com/obersuhl) - A.Schiegnitz (2012) - 16 II/P
+    * [Iba](http://binauralpipes.com/iba) - Dauphin (1715) - 9 I/P
+    * [Lochtum](http://binauralpipes.com/lochtum) - Anonymus (vemutlich 1746) - 17 II/P
+    * [Othfresen](http://binauralpipes.com/othfresen) - P. Furtwängler & Hammer (1895) - 18 II/P
+    * [Villa Seligmann](http://binauralpipes.com/villaseligmann) - W. Sauer (1896) - 6 II/P
 
 
 GrandOrgue ODFs for Commercial Sample Sets
