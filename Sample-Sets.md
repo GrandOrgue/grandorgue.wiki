@@ -37,12 +37,15 @@ http://www.appletonaudio.com/sample-sets/st-stephens-penrith/
     * Italian Spinet: http://duphly.free.fr/en/epinette.html
     * Diatonic Accordion: http://duphly.free.fr/en/diato.html
 
-* Virtual-Organs.nl successor ( http://www.pbrd.nl/index.php/vo/downloads CC Attribution-NonCommercial-ShareAlike 3.0 Unported)
+* Virtual-Organs.nl successor ( http://www.pbrd.nl/index.php/samplesets/downloaden CC Attribution-NonCommercial-ShareAlike 3.0 Unported)
     * Kaat en Tijhuis 
     * Pekla 
     * Walcker Wildervank Complete: http://mictes.de/sampleset-walcker-wildervank/ including graphical interface, all Couplers and Divisionals / Generals; runs in GO (latest)
     * Wildervank HW1 
     * Carillon Beiaard Gent 
+
+* Eric Turpault
+    * Lurie Carillon sample set for GO https://drive.google.com/file/d/10Bg-xufE7jJKFIb0JqfJdPNjByjd5JrH/view?usp=sharing
 
 * South African Virtual Pipe Organ Project
     * Barton Theatre organ https://sites.google.com/site/virtualpipeorgans/home/barton-series-for-grandorgue
