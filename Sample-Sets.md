@@ -112,6 +112,8 @@ https://plus.google.com/103958129553708971826
     * [Othfresen](http://binauralpipes.com/othfresen) - P. Furtwängler & Hammer (1895) - 18 II/P
     * [Villa Seligmann](http://binauralpipes.com/villaseligmann) - W. Sauer (1896) - 6 II/P
 
+* Bas Kleinbloesem
+    * [Cabinetorgan in Bennekom](https://legro.free.nf/) - 1762 Dethlef Onderhorst
 
 GrandOrgue ODFs for Commercial Sample Sets
 ================================================
