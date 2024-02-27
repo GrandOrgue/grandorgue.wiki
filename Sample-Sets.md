@@ -56,7 +56,8 @@ http://www.appletonaudio.com/sample-sets/st-stephens-penrith/
     * The PROSPECTUM Stocking Stuffer Organ: http://www.prospectum.com/index.php?language=english&id1=2&id2=10
 https://plus.google.com/103958129553708971826
 
-* Pibrac Demo: http://pibrac.free.fr/orgue/orgue_en.htm
+* Jean-Luc Derouineau
+    * Orgue de Pibrac – France: https://drive.google.com/drive/folders/1z-G1oQv7RwAWJAY1MPhB-i4OkN-Zgdr4?usp=sharing
 
 * Ott Orgel http://orgel.datzko.ch/
 
