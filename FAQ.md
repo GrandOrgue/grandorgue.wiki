@@ -40,11 +40,11 @@ See [BUILD.md](https://github.com/GrandOrgue/grandorgue/blob/master/BUILD.md) in
 
 # I want to modify/create ODF (organ definition files) for GO
 
-GO includes a "telegram style" ODF and organ package reference in its help (Anybody is welcome to submit improvements for our help). You should also enable "strict ODF mode" in the GO settings, as this will report various potential problems. In regards to temperament handling, it will only report larger, probably incorrect retunings - each pipe of each stop still needs to be checked manually in equal temperament for smaller errors.
+GO includes a "telegram style" ODF and organ package reference in its help (Anybody is welcome to submit improvements for our help). You should also enable "strict ODF mode" in the GO settings, as this will report various potential problems. In regards to temperament handling, it will only report larger, probably incorrect re-tunings - each pipe of each stop still needs to be checked manually in equal temperament for smaller errors.
 
-There is [OdfEdit](https://github.com/GrandOrgue/ODFEdit) - a python3-based GUI tool for editing ODFs.
+There is [OdfEdit](https://github.com/GrandOrgue/ODFEdit) - a python3-based GUI tool for editing ODFs. Also a completely GUI based option for both editing and creating ODFs is to use [GoOdf](https://github.com/GrandOrgue/GoOdf) that completely removes the need to learn to manipulate the .organ config file text manually.
 
-# There are lots of awesome sample sets for Haupwerk. Can I use them with GrandOrgue?
+# There are lots of awesome sample sets for Hauptwerk. Can I use them with GrandOrgue?
 
 GrandOrgue can not load a Hauptwerk sample set directly, but if the samples are not encrypted, you can add a GrandOrgue-style ODF for the set and then you can open it with GrandOrgue. There are two options of getting ODF for hauptwerk-style sample sets:
 
