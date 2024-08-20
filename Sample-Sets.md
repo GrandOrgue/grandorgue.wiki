@@ -4,7 +4,7 @@ Free or demo sample sets
 ================================================
 
 These sample sets are supported by GrandOrgue under different license agreements.
-Please read the individual license agrements for details.
+Please read the individual license agreements for details.
 
 * Sample sets from Lars Palo http://www.familjenpalo.se/vpo/download
     * [Bureå Funeral Chapel](http://familjenpalo.se/vpo/burea-funeral-chapel/): 16 bit, 44.1kHz, 1 manual, 6 stops - extended version included
@@ -22,14 +22,9 @@ Please read the individual license agrements for details.
 
 * Nicholas Appleton https://mps-orgelseite.de/home/forum/index.php?thread/1019-st-stephens-st-augustines/&postID=9224&highlight=appleton#post9224
     * St Augustine's, Neutral Bay, NSW Australia (1929 Hill, Norman and Beard)
-http://www.appletonaudio.com/sample-sets/st-augustines-neutral-bay/
     * St Stephen's, Penrith, NSW Australia (1874 Charles Jackson - with modifications)
-http://www.appletonaudio.com/sample-sets/st-stephens-penrith/
 
-* Mark Beverley
-    * Prudhoe Methodist Church. http://www.rkbev.com/prudhoemethodist.html
-
-* Soni Musicae
+* Soni Musicae http://duphly.free.fr/
     * The Ghent Belfry Carillon - Belgium: http://duphly.free.fr/en/carillon.html
     * Orgue de salon - France: http://duphly.free.fr/en/salon.html
     * Small Italian Harpsichord (17th Century): http://duphly.free.fr/en/italien.html
@@ -49,7 +44,7 @@ http://www.appletonaudio.com/sample-sets/st-stephens-penrith/
     * Lurie Carillon sample set for GO https://drive.google.com/file/d/10Bg-xufE7jJKFIb0JqfJdPNjByjd5JrH/view?usp=sharing
 
 * South African Virtual Pipe Organ Project
-    * Barton Theatre organ https://sites.google.com/site/virtualpipeorgans/home/barton-series-for-grandorgue
+    * Barton Theatre organ and more: https://sites.google.com/site/savirtualorgans/
 
 * Prospectum
     * Gernot's happy birthday organ: http://www.prospectum.com/index.php?language=english&id1=2&id2=99 (temporary? unavailable due to site revision)
@@ -61,15 +56,13 @@ https://plus.google.com/103958129553708971826
 
 * Ott Orgel http://orgel.datzko.ch/
 
-* https://plus.google.com/103958129553708971826/posts
-
 * MPS Orgelseite https://grandorgue.de
     * Demo/free version: Rotterdam Marcussen wet, Krzeszow, Caen, Smecno, Nordheim, Billerbeck ... (forum registration required)
     * Free impulse-responses, utilities ...
     * Chat, forum, ...
     * Also offers ODFs for full-version commercial sets (see list below)
 
-* Sonus Paradisi
+* Sonus Paradisi https://www.sonusparadisi.cz/
     * lots of ODFs can be found at [MPS Orgelseite](https://grandorgue.de)
     * Buckeburg, Janke Organ, Surround Demo: 24 bit, 48kHz, 4 channels (some ranks in 6 channels), 3 manual, pedal, 47 stops. 32GB RAM is minimum (for load stereo-only), 64 GB RAM is recommended
         * The information and the download link: https://www.sonusparadisi.cz/en/blog/buckeburg-vol-1-complete-virtual-organ-47-stops-for-free/
@@ -83,13 +76,11 @@ https://plus.google.com/103958129553708971826
     * Psaltery Organ, Manresa 1764 - http://www.casacota.net/perl?num=1459976650
     * Manuel Perez Molero Organ, Segovia 1719 - http://www.casacota.net/perl?num=1479810041
 
-* Maltese Historic Pipe Organs http://maltesepipeorgans.webs.com/downloads-1
+* Maltese Historic Pipe Organs http://mhpo.epizy.com/ contact Mark Bugeja on marcusfb(at)gmail(dot)com)
     * Balzan original version
     * Fontana original version
-    * Nadur organ (http://maltesepipeorgans4.webs.com)
-    * Naxxar organ (http://maltesepipeorgans3.webs.com)
-
-      (Kindly note that these websites will no longer be accessible after 31 March 2021 and attempts are being made to migrate to another web hosting service. In case of difficulty or delay in publishing the new url, kindly contact Mark Bugeja on marcusfb(at)gmail(dot)com)
+    * Nadur organ
+    * Naxxar organ
                                                                             
 * Piotr Grabowski https://piotrgrabowski.pl/
     * Skrzatusz - 18 stops, 2 manual + pedal
@@ -100,11 +91,6 @@ https://plus.google.com/103958129553708971826
     * Szczecinek - 35 stops, 2 manual + pedal
     * Lipiny - 25 stops, 2 manual + pedal
     * Green Positiv - 3 stops, 1 manual
-
-* Panos Virtual Organs (site owner died)
-
-* BONZI ANDREA ANGELO (broken)
-    * QT8 http://www.organitaliani.andreabonzi.it/
 
 * Binauralpipes: http://binauralpipes.com/instrumente
     * [Niederzwehren](http://binauralpipes.com/niederzwehren) - Noeske (1987) - 24 III/P
