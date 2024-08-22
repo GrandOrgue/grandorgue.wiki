@@ -56,7 +56,7 @@ https://plus.google.com/103958129553708971826
 
 * Ott Orgel http://orgel.datzko.ch/
 
-* MPS Orgelseite https://grandorgue.de
+* MPS Orgelseite https://mps-orgelseite.de/home/
     * Demo/free version: Rotterdam Marcussen wet, Krzeszow, Caen, Smecno, Nordheim, Billerbeck ... (forum registration required)
     * Free impulse-responses, utilities ...
     * Chat, forum, ...
@@ -113,7 +113,7 @@ Please read the individual license agrements for details.
     * Krzeszow Surround (also available at MPS Orgelseite): https://virtualpipeorgans.wordpress.com/sample-sets/odfs-for-grandorgue/krzeszow-odf-for-grandorgue/
     * Menesterol Surround, wet and semi-dry (the last two also available at MPS Orgelseite): https://virtualpipeorgans.wordpress.com/sample-sets/odfs-for-grandorgue/menesterol-odf-for-grandorgue/
 
-* MPS Orgelseite https://grandorgue.de hosts ODFs for the following full version sample sets (forum registration required):
+* MPS Orgelseite https://mps-orgelseite.de/home/ hosts ODFs for the following full version sample sets (forum registration required):
     * Krzeszow Surround
     * Rotterdam Hoofdorgel Dry
     * Zlata Koruna Wet
