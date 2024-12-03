@@ -14,6 +14,7 @@ Please read the individual license agreements for details.
     * Bureå Church choir organ: 24 bit, 48kHz, 1 manual, pedal, 7 stops
     * [Norrfjärden Church baroque replica organ](http://familjenpalo.se/vpo/about-my-samplesets/norrfjarden-church): 24 bit, 44.1kHz, 3 manuals, pedal, 36 stops + tremulants, couplers and effects
     * [Bygdsiljum Church](http://familjenpalo.se/vpo/bygdsiljum-church): 24 bit, 48kHz, 2 manuals, pedal 11 stops + tremulant and couplers
+    * [Jukkasjärvi Church](https://familjenpalo.se/vpo/jukkasjarvi-church-organ-sample-set/): 24 bit, 48kHz, 2 manuals, pedal, 15 stops + tremulant, couplers and effects.
     * Coupler demo - http://www.familjenpalo.se/sites/default/files/sampleset/demo-16-4.7z
     * GrandOrgue ODFs for samplesets by others - http://www.familjenpalo.se/vpo/others
 
