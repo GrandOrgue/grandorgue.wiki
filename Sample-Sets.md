@@ -10,7 +10,7 @@ Please read the individual license agreements for details.
     * [Bureå Funeral Chapel](http://familjenpalo.se/vpo/burea-funeral-chapel/): 16 bit, 44.1kHz, 1 manual, 6 stops - extended version included
     * [Bureå Church](http://familjenpalo.se/vpo/about-burea-church/): 16 bit, 44.1kHz, 3 manuals, pedal, 33 stops - extended version included
     * [Kalvträsk Church](http://familjenpalo.se/vpo/kalvtrask/): 24 bit, 48kHz, 1 manual, pedal 7 stops - extended version 2 manual, pedal, 33 stops included
-    * [Piteå School of Music](http://familjenpalo.se/vpo/pitea-mhs/): 16 bit, 44.1kHz, 3 manuals, pedal, 35 stops
+    * [Piteå School of Music](http://familjenpalo.se/vpo/pitea-mhs/): 16 bit, 44.1kHz, 3 manuals, pedal, 35 stops - extended version included
     * Bureå Church choir organ: 24 bit, 48kHz, 1 manual, pedal, 7 stops
     * [Norrfjärden Church baroque replica organ](http://familjenpalo.se/vpo/about-my-samplesets/norrfjarden-church): 24 bit, 44.1kHz, 3 manuals, pedal, 36 stops + tremulants, couplers and effects
     * [Bygdsiljum Church](http://familjenpalo.se/vpo/bygdsiljum-church): 24 bit, 48kHz, 2 manuals, pedal 11 stops + tremulant and couplers
