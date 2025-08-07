@@ -82,6 +82,9 @@ https://plus.google.com/103958129553708971826
     * Fontana original version
     * Nadur organ
     * Naxxar organ
+    * Ta' Xbiex Organ
+    * Siggiewi Organ
+    * Marsa Organ
                                                                             
 * Piotr Grabowski https://piotrgrabowski.pl/
     * Skrzatusz - 18 stops, 2 manual + pedal
