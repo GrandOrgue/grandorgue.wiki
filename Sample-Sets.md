@@ -34,8 +34,8 @@ Please read the individual license agreements for details.
     * Italian Spinet: http://duphly.free.fr/en/epinette.html
     * Diatonic Accordion: http://duphly.free.fr/en/diato.html
 
-* Virtual-Organs.nl successor ( http://www.pbrd.nl/index.php/samplesets/downloaden CC Attribution-NonCommercial-ShareAlike 3.0 Unported)
-    * Kaat en Tijhuis 
+* Some Virtual-Organs.nl sample sets (CC Attribution-NonCommercial-ShareAlike 3.0 Unported) for HW can be downloaded from https://hauptwerk-augustine.info/Large_Dutch.php where also a composite can be found. 
+    * Kaat en Tijhuis https://drive.google.com/file/d/1abXMuqOdikWrvYmVdqYmWXIJIvUMJX2K/view?usp=sharing
     * Pekla 
     * Walcker Wildervank Complete: http://mictes.de/sampleset-walcker-wildervank/ including graphical interface, all Couplers and Divisionals / Generals; runs in GO (latest)
     * Wildervank HW1 
